@@ -1,0 +1,5 @@
+{
+  "name": "deep-interview",
+  "version": "0.1.0",
+  "description": "모호한 요청을 소크라테스식 질문으로 인터뷰해 실행 가능한 요구사항으로 정리한다."
+}
